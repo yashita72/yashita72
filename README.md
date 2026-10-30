@@ -20,9 +20,9 @@
 
 <div align="center">
   
-[![Portfolio](https://img.shields.io/badge/Portfolio-akshattalwar.me-blue?style=for-the-badge&logo=google-chrome&logoColor=white)]
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Akshat_Talwar-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yashita-gaur)
-[![Email](https://img.shields.io/badge/Email-akshattalwar100%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yashitagaur09@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Yashita_Gaur-blue?style=for-the-badge&logo=google-chrome&logoColor=white)]
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Yashita_Gaur-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yashita-gaur)
+[![Email](https://img.shields.io/badge/Email-yashitagaur09@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yashitagaur09@gmail.com)
 
 </div>
 
