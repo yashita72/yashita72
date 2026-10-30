@@ -1,33 +1,5 @@
-akshattalwar001
-akshattalwar001
-Repository navigation
-Code
-Issues
-Pull requests
-Agents
-Actions
-Projects
-Security and quality
-Insights
-akshattalwar001
-/README.md
-Go to file
-t
-T
-akshattalwar001
-akshattalwar001
-Fix portfolio link in README
-212a160
- · 
-8 months ago
 
-Preview
-
-Code
-
-Blame
-96 lines (56 loc) · 5.56 KB
-## Hi there, I'm Akshat Talwar <img width="100px" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExYWY1bmFrdWVyd3c0YXAxYnQwazc1MTMxendtM2k1bnB0Z251Ymh1cCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/dRk36UfCgXgblG6LHv/giphy.gif" />
+## Hi there, I'm Yashita Gaur <img width="100px" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExYWY1bmFrdWVyd3c0YXAxYnQwazc1MTMxendtM2k1bnB0Z251Ymh1cCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/dRk36UfCgXgblG6LHv/giphy.gif" />
 <div>
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=2E9EF7&vCenter=true&width=600&lines=Machine+Learning;Python+%26+Go+API+%F0%9F%94%97;Open+Source+Contributor;Turning+Data+into+Insights+%F0%9F%93%8A" alt="Typing SVG" align="left" width="50%" />
@@ -48,9 +20,9 @@ Blame
 
 <div align="center">
   
-[![Portfolio](https://img.shields.io/badge/Portfolio-akshattalwar.me-blue?style=for-the-badge&logo=google-chrome&logoColor=white)](https://akshattalwar.me)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Akshat_Talwar-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/akshat-talwar)
-[![Email](https://img.shields.io/badge/Email-akshattalwar100%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:akshattalwar100@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-akshattalwar.me-blue?style=for-the-badge&logo=google-chrome&logoColor=white)]
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Akshat_Talwar-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yashita-gaur)
+[![Email](https://img.shields.io/badge/Email-akshattalwar100%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yashitagaur09@gmail.com)
 
 </div>
 
@@ -58,7 +30,7 @@ Blame
 
 ##  Who Am I
 
-Helloo myself Akshat Talwar... I work around machine learning, deep learning, computer vision and agentic ai. I’m comfortable with deployment, ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) , ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) and ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black) and i learn new tools or frameworks very quickly. I like building things that actually work end-to-end and experimenting with LLMs, RAG and automation workflows to make ai systems more useful in real scenarios.
+Helloo myself Yashita gaur... I work around machine learning, deep learning, computer vision and agentic ai. I’m comfortable with deployment, ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) , ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) and ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black) and i learn new tools or frameworks very quickly. I like building things that actually work end-to-end and experimenting with LLMs, RAG and automation workflows to make ai systems more useful in real scenarios.
 
 ---
 
@@ -100,6 +72,6 @@ Helloo myself Akshat Talwar... I work around machine learning, deep learning, co
 
 <div align="center">
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=akshattalwar001&theme=gruvbox-duo)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com?user=yashita72&theme=gruvbox-duo)](https://git.io/streak-stats)
 
 </div>
