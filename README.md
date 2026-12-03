@@ -1,8 +1,8 @@
+## Hi there, I'm Yashita Gaur <img width="80px" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExYWY1bmFrdWVyd3c0YXAxYnQwazc1MTMxendtM2k1bnB0Z251Ymh1cCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/dRk36UfCgXgblG6LHv/giphy.gif" />
 
-## Hi there, I'm Yashita Gaur <img width="100px" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExYWY1bmFrdWVyd3c0YXAxYnQwazc1MTMxendtM2k1bnB0Z251Ymh1cCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/dRk36UfCgXgblG6LHv/giphy.gif" />
 <div>
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=2E9EF7&vCenter=true&width=600&lines=Machine+Learning;Python+%26+Go+API+%F0%9F%94%97;Open+Source+Contributor;Turning+Data+into+Insights+%F0%9F%93%8A" alt="Typing SVG" align="left" width="50%" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=3000&pause=1000&color=2E9EF7&vCenter=true&width=600&lines=AI+%26+Agentic+Workflows+Engineer;Python%2C+TypeScript+%26+Go+Developer;Open+Source+Maintainer+%26+Contributor;Building+End-to-End+AI+Systems" alt="Typing SVG" align="left" width="52%" />
   </a>
   <picture align="right">
     <source
@@ -13,58 +13,76 @@
       media="(prefers-color-scheme: light)"
       srcset="https://raw.githubusercontent.com/akshattalwar001/akshattalwar001/github-breakout/images/breakout-light.svg"
     />
-    <img alt="Breakout Game" src="https://raw.githubusercontent.com/akshattalwar001/akshattalwar001/github-breakout/images/breakout-light.svg" width="45%" />
+    <img alt="Breakout Game" src="https://raw.githubusercontent.com/akshattalwar001/akshattalwar001/github-breakout/images/breakout-light.svg" width="44%" />
   </picture>
 </div>
 <br clear="both"/>
 
 <div align="center">
-  
-[![Portfolio](https://img.shields.io/badge/Portfolio-Yashita_Gaur-blue?style=for-the-badge&logo=google-chrome&logoColor=white)]
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Yashita_Gaur-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yashita-gaur)
 [![Email](https://img.shields.io/badge/Email-yashitagaur09@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yashitagaur09@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-@yashita72-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yashita72)
 
 </div>
 
 ---
 
-##  Who Am I
+## Who Am I
 
-Helloo myself Yashita gaur... I work around machine learning, deep learning, computer vision and agentic ai. I’m comfortable with deployment, ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) , ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) and ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black) and i learn new tools or frameworks very quickly. I like building things that actually work end-to-end and experimenting with LLMs, RAG and automation workflows to make ai systems more useful in real scenarios.
+I'm **Yashita Gaur**, an AI & Full-Stack Developer working across **Machine Learning, Deep Learning, Computer Vision, and Agentic AI workflows**. I enjoy building production-ready, end-to-end systems—from multi-agent code review pipelines with **LangGraph & Gemini** to full-stack web apps with **Next.js, FastAPI, Docker, and PostgreSQL**.
+
+- Currently maintaining **[Dev-Sentinels](https://github.com/yashita72/Dev-Sentinels)**, an open-source multi-agent AI PR reviewer.
+- Contributing actively to open-source AI & data tooling (including **[Ciaren](https://github.com/ciaren-labs/Ciaren)**).
+- Fast learner who loves turning experimental LLM, RAG, and CV ideas into reliable deployed products.
+
+---
+
+## Featured Projects & Open Source
+
+| Project | Description | Tech Stack |
+| :--- | :--- | :--- |
+| **[Dev-Sentinels](https://github.com/yashita72/Dev-Sentinels)** | Open-source AI code review tool for GitHub PRs and local CLI diffs using a multi-agent LangGraph workflow (bug, security & refactoring reviewers). | `Python` `FastAPI` `LangGraph` `Gemini API` `Pytest` |
+| **[YwD — Campus Marketplace](https://github.com/Aaradhy1607/YwD)** | Peer-to-peer campus gear rental marketplace with OTP handover verification, escrow deposits, and Razorpay/UPI flows. | `Next.js 15` `TypeScript` `Prisma` `PostgreSQL` `Auth.js` |
+| **[Ciaren (Open Source PRs)](https://github.com/ciaren-labs/Ciaren)** | Contributed frontend accessibility enhancements and cross-engine (`pandas` / `Polars`) regex transformation support. | `React` `TypeScript` `Python` `Pandas` `Polars` |
 
 ---
 
 ## Tech Stack
-<img align="right" width="250px" src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExOHZzb2gxcDgwdnl6d3ZkdjNzMXd0ZTIxazN2cGtmbjQ5ZW03ZmNxayZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/Yc65Sk2Hwkzgk/giphy.gif" />
 
+<img align="right" width="230px" src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExOHZzb2gxcDgwdnl6d3ZkdjNzMXd0ZTIxazN2cGtmbjQ5ZW03ZmNxayZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/Yc65Sk2Hwkzgk/giphy.gif" />
 
-### Programming & Core <img width="20px" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExYzVnYTVlNW9waTF2ODRnMjhsNmV6NHkxNGlzb2xiMDZobDFubWl3eiZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/LMt9638dO8dftAjtco/giphy.gif" />
-
+### Languages & Core
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-### Machine Learning & AI <img width="20px" src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExOWs5eTE4Mm91YjRzejFxMmZhaXhzNXpndnlucnd5bTVkOHlrdGVybCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/GrPgFtvyLlgElFiO7m/giphy.gif" />
+### AI, Agentic Systems & Computer Vision
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Polars](https://img.shields.io/badge/Polars-CD792C?style=for-the-badge&logo=polars&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-
-### Computer Vision <img width="25px" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZGdqMXZ2ZWFneTB6bm9lY21sZmM2ZG0yMnE2djVxNW5xcTFpYmRyYiZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/YjQk70gmQLDmJTawn0/giphy.gif" />
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 ![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=google&logoColor=white)
 
-### Backend <img width="25px" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExOW9rdmg5dTBpOWJ6dXE4amd1dXZ5aWdnczg2c2N5aGFtNGI3cmtlYyZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9dHM/ksE9feSa2b4V2GYwY4/giphy.gif" />
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+### Backend, Web & Databases
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
 
-### Deployment & Hosting <img width="20px" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExOWRzODN0bnFvNTZhbTUzMXNheTljNDlrZzNtYXNpN3dncWp1OTFrZyZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/NCGWr6akCCFNkY0hEf/giphy.gif" />
-![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white)
-![Heroku](https://img.shields.io/badge/Heroku-430098?style=for-the-badge&logo=heroku&logoColor=white)
+### DevOps & Deployment
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white)
 
 ---
 
