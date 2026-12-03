@@ -2,7 +2,7 @@
 
 <div>
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=3000&pause=1000&color=2E9EF7&vCenter=true&width=600&lines=AI+%26+Agentic+Workflows+Engineer;Python%2C+TypeScript+%26+Go+Developer;Open+Source+Maintainer+%26+Contributor;Building+End-to-End+AI+Systems" alt="Typing SVG" align="left" width="52%" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=3000&pause=1000&color=2E9EF7&vCenter=true&width=600&lines=AI+%26+Agentic+Workflows+Engineer;Python%2C+Java%2C+TypeScript+%26+Go;Open+Source+Maintainer+%26+Contributor;DSA+%26+Full-Stack+Web+Developer" alt="Typing SVG" align="left" width="52%" />
   </a>
   <picture align="right">
     <source
@@ -20,9 +20,9 @@
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Yashita_Gaur-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yashita-gaur)
-[![Email](https://img.shields.io/badge/Email-yashitagaur09@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yashitagaur09@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-@yashita72-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yashita72)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Yashita_Gaur-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yashita-gaur-371b163a2)
+[![LeetCode](https://img.shields.io/badge/LeetCode-yashita--gaur-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/yashita-gaur/)
+[![Email](https://img.shields.io/badge/Email-yashitagaur72@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yashitagaur72@gmail.com)
 
 </div>
 
@@ -30,11 +30,11 @@
 
 ## Who Am I
 
-I'm **Yashita Gaur**, an AI & Full-Stack Developer working across **Machine Learning, Deep Learning, Computer Vision, and Agentic AI workflows**. I enjoy building production-ready, end-to-end systems—from multi-agent code review pipelines with **LangGraph & Gemini** to full-stack web apps with **Next.js, FastAPI, Docker, and PostgreSQL**.
+I'm **Yashita Gaur**, an AI & Full-Stack Developer working across **Machine Learning, Deep Learning, Computer Vision, and Agentic AI workflows**, alongside strong problem-solving in **Data Structures & Algorithms (Java & Python)**. I enjoy building production-ready, end-to-end systems—from multi-agent code review pipelines with **LangGraph & Gemini** to responsive web apps with **Next.js, FastAPI, Docker, and PostgreSQL**.
 
 - Currently maintaining **[Dev-Sentinels](https://github.com/yashita72/Dev-Sentinels)**, an open-source multi-agent AI PR reviewer.
 - Contributing actively to open-source AI & data tooling (including **[Ciaren](https://github.com/ciaren-labs/Ciaren)**).
-- Fast learner who loves turning experimental LLM, RAG, and CV ideas into reliable deployed products.
+- Practicing algorithmic problem-solving daily on **[LeetCode](https://leetcode.com/u/yashita-gaur/)** with documented Java & Python solutions.
 
 ---
 
@@ -44,6 +44,8 @@ I'm **Yashita Gaur**, an AI & Full-Stack Developer working across **Machine Lear
 | :--- | :--- | :--- |
 | **[Dev-Sentinels](https://github.com/yashita72/Dev-Sentinels)** | Open-source AI code review tool for GitHub PRs and local CLI diffs using a multi-agent LangGraph workflow (bug, security & refactoring reviewers). | `Python` `FastAPI` `LangGraph` `Gemini API` `Pytest` |
 | **[YwD — Campus Marketplace](https://github.com/Aaradhy1607/YwD)** | Peer-to-peer campus gear rental marketplace with OTP handover verification, escrow deposits, and Razorpay/UPI flows. | `Next.js 15` `TypeScript` `Prisma` `PostgreSQL` `Auth.js` |
+| **[Space Edge Design](https://github.com/yashita72/Space-Edge-Design)** | Production interior design & architecture business website built and deployed with responsive UI, local SEO, and Google Reviews integration. | `HTML5` `CSS3` `JavaScript` `Responsive UI` |
+| **[NeetCode 150 Solutions](https://github.com/yashita72/Neetcode-150-Java-and-Python-Solutions)** | Structured Data Structures & Algorithms solutions across Arrays, Two Pointers, Sliding Window, Binary Search, Stacks, and Linked Lists. | `Java` `Python` `DSA` |
 | **[Ciaren (Open Source PRs)](https://github.com/ciaren-labs/Ciaren)** | Contributed frontend accessibility enhancements and cross-engine (`pandas` / `Polars`) regex transformation support. | `React` `TypeScript` `Python` `Pandas` `Polars` |
 
 ---
@@ -54,6 +56,7 @@ I'm **Yashita Gaur**, an AI & Full-Stack Developer working across **Machine Lear
 
 ### Languages & Core
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -69,10 +72,13 @@ I'm **Yashita Gaur**, an AI & Full-Stack Developer working across **Machine Lear
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 ![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=google&logoColor=white)
 
-### Backend, Web & Databases
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+### Frontend, Backend & Databases
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
